@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "question": "I was charged twice for my order. Can you help me get a refund?",
+    "response": "I sincerely apologize for the double charge on your account. I've immediately initiated a full refund for the duplicate charge, which should appear in your account within 3-5 business days. I've also added a $10 courtesy credit to your account for the inconvenience. Is there anything else I can help you with today?",
+    "category": "billing"
+  },
+  {
+    "id": 2,
+    "question": "How do I reset my password?",
+    "response": "Click the 'Forgot Password' link on the login page. You'll receive an email with a reset link within 5 minutes. If you don't see it, please check your spam folder. The link expires in 1 hour for security reasons. Let me know if you need further assistance!",
+    "category": "technical"
+  },
+  {
+    "id": 3,
+    "question": "What's your return policy?",
+    "response": "We offer a 30-day return policy for most items. Products must be unused and in original packaging. Simply initiate a return through your account dashboard or contact us directly. Return shipping is free, and refunds are processed within 5-7 business days after we receive the item.",
+    "category": "policy"
+  },
+  {
+    "id": 4,
+    "question": "My package hasn't arrived yet. Where is it?",
+    "response": "I've tracked your package (tracking #TRK123456789) and see it's currently in transit with an expected delivery date of tomorrow by 8 PM. It's at the regional distribution center in your area. You can track it in real-time using the link I'll send to your email. Would you like me to set up delivery notifications?",
+    "category": "shipping"
+  },
+  {
+    "id": 5,
+    "question": "Can I upgrade my subscription plan?",
+    "response": "Absolutely! You can upgrade anytime from your account settings under 'Subscription.' The upgrade is prorated, so you'll only pay the difference for the remaining billing period. The new features activate immediately. Would you like me to walk you through the process?",
+    "category": "account"
+  },
+  {
+    "id": 6,
+    "question": "I received a damaged product. What should I do?",
+    "response": "I'm very sorry about the damaged product. Please send me a photo of the damage, and I'll immediately ship a replacement at no cost with expedited shipping. You don't need to return the damaged item. I'm also adding a 15% discount code for your next purchase as an apology. Can you send the photo now?",
+    "category": "product_issue"
+  },
+  {
+    "id": 7,
+    "question": "Do you offer student discounts?",
+    "response": "Yes! We offer a 20% student discount. Simply verify your student status through our partner SheerID at checkout, or email your student ID to support@company.com. The discount applies to all products except sale items and renews annually as long as you're enrolled.",
+    "category": "sales"
+  },
+  {
+    "id": 8,
+    "question": "How do I cancel my subscription?",
+    "response": "I can help you cancel. Go to Account Settings > Subscription > Cancel Subscription. You'll retain access until the end of your current billing period. Before you go, is there anything we could do to improve your experience? We also offer a pause option if you need a temporary break.",
+    "category": "account"
+  },
+  {
+    "id": 9,
+    "question": "What payment methods do you accept?",
+    "response": "We accept all major credit cards (Visa, MasterCard, Amex, Discover), PayPal, Apple Pay, Google Pay, and bank transfers for orders over $500. All transactions are encrypted with 256-bit SSL security. International customers can pay in their local currency with automatic conversion.",
+    "category": "payment"
+  },
+  {
+    "id": 10,
+    "question": "Can I change my delivery address after ordering?",
+    "response": "If your order hasn't shipped yet, I can update the address immediately. Let me check... Your order is still processing, so I can change it now. Please provide the new complete address including postal code, and I'll update it within the next 2 minutes.",
+    "category": "shipping"
+  },
+  {
+    "id": 11,
+    "question": "Is my data secure with your service?",
+    "response": "Absolutely. We use bank-level 256-bit encryption, are SOC 2 Type II certified, and comply with GDPR and CCPA regulations. Your data is stored in secure, geographically distributed data centers with regular third-party security audits. We never sell your data to third parties. You can review our full security whitepaper at security.company.com.",
+    "category": "security"
+  },
+  {
+    "id": 12,
+    "question": "How long does shipping take?",
+    "response": "Standard shipping takes 5-7 business days. Expedited shipping (2-3 days) and overnight options are available at checkout. International shipping varies by destination (typically 10-15 business days). All orders ship within 24 hours on business days. You'll receive tracking information via email once shipped.",
+    "category": "shipping"
+  },
+  {
+    "id": 13,
+    "question": "Can I speak to a supervisor?",
+    "response": "I'd be happy to help resolve your concern directly, as I have full authority to address most issues. Could you please share what's troubling you so I can assist? However, if you'd still prefer to speak with a supervisor, I can arrange a callback within 2 hours. Which would you prefer?",
+    "category": "escalation"
+  },
+  {
+    "id": 14,
+    "question": "Do you have a mobile app?",
+    "response": "Yes! Our mobile app is available for both iOS (App Store) and Android (Google Play). It offers the same features as our website plus mobile-exclusive features like biometric login, push notifications, and offline mode. The app has a 4.8-star rating with over 100K downloads. Would you like me to send you the download links?",
+    "category": "product_info"
+  },
+  {
+    "id": 15,
+    "question": "What's the difference between the Pro and Enterprise plans?",
+    "response": "Great question! The Pro plan ($49/month) includes up to 10 users, 100GB storage, and standard support. Enterprise ($199/month) offers unlimited users, 1TB storage, priority 24/7 support, custom integrations, dedicated account manager, and SLA guarantees. Enterprise also includes advanced analytics and API access. Which features are most important for your needs?",
+    "category": "sales"
+  },
+  {
+    "id": 16,
+    "question": "I can't log into my account.",
+    "response": "Let's get you back in. First, try resetting your password using the 'Forgot Password' link. If that doesn't work, verify you're using the correct email address. Still having trouble? Your account might be temporarily locked for security. I can unlock it immediately—just confirm your email address and phone number for verification.",
+    "category": "technical"
+  },
+  {
+    "id": 17,
+    "question": "Can I get a bulk discount for ordering 50 units?",
+    "response": "Absolutely! For orders of 50+ units, we offer tiered discounts: 50-99 units (15% off), 100-249 units (20% off), 250+ units (25% off). I can create a custom quote for you right now. Additionally, bulk orders qualify for free shipping and extended payment terms. What quantity are you considering?",
+    "category": "sales"
+  },
+  {
+    "id": 18,
+    "question": "Why was my account suspended?",
+    "response": "I see your account was flagged for unusual activity as a security precaution. This typically happens with multiple failed login attempts or suspicious transactions. I can verify your identity and restore access immediately. For security, please confirm your registered email, phone number, and the last transaction date. This will take just 2 minutes.",
+    "category": "account"
+  },
+  {
+    "id": 19,
+    "question": "How do I export my data?",
+    "response": "You can export all your data from Settings > Data & Privacy > Export Data. Choose your format (CSV, JSON, or PDF) and click 'Request Export.' You'll receive a download link via email within 24 hours. The export includes all your account information, activity history, and content. The link remains active for 7 days.",
+    "category": "technical"
+  },
+  {
+    "id": 20,
+    "question": "What are your business hours?",
+    "response": "Our customer support is available 24/7/365! Chat and email support respond within 15 minutes on average. Phone support is available Monday-Friday 8 AM - 8 PM EST, and Saturday-Sunday 10 AM - 6 PM EST. Enterprise customers have dedicated 24/7 phone support. How can I help you right now?",
+    "category": "general"
+  },
+  {
+    "id": 21,
+    "question": "Can I get a refund?",
+    "response": "maybe",
+    "category": "billing"
+  },
+  {
+    "id": 22,
+    "question": "I need help with installation.",
+    "response": "Thank you for reaching out. Installation is straightforward: 1) Download the installer from our website, 2) Run the .exe file, 3) Follow the on-screen prompts, 4) Restart your computer. Detailed instructions with screenshots are available in our knowledge base at docs.company.com/install. If you encounter any specific errors, please let me know the error message and I'll guide you through it.",
+    "category": "technical"
+  },
+  {
+    "id": 23,
+    "question": "Is there a free trial available?",
+    "response": "Yes! We offer a 14-day free trial with full access to all Pro features—no credit card required. You can cancel anytime during the trial with no charges. After the trial, plans start at $19/month. Would you like me to set up your free trial account now? I'll send activation instructions to your email.",
+    "category": "sales"
+  },
+  {
+    "id": 24,
+    "question": "How do I update my billing information?",
+    "response": "Easy! Log into your account, go to Settings > Billing > Payment Methods. Click 'Edit' next to your current payment method or 'Add New' for a different card. Changes take effect immediately and apply to your next billing cycle. All payment information is encrypted and PCI-DSS compliant. Need help navigating there?",
+    "category": "billing"
+  },
+  {
+    "id": 25,
+    "question": "What's your privacy policy?",
+    "response": "Our privacy policy is available at company.com/privacy. Key points: We collect only necessary data for service delivery, never sell your information to third parties, comply with GDPR/CCPA, use encryption for all data transmission, and allow you to delete your account anytime. We're transparent about data usage and send annual privacy reports. Would you like me to clarify any specific aspect?",
+    "category": "policy"
+  },
+  {
+    "id": 26,
+    "question": "Can I integrate your service with Slack?",
+    "response": "Yes! We have a native Slack integration. To set it up: 1) Go to Settings > Integrations > Slack, 2) Click 'Connect to Slack', 3) Authorize the app in your Slack workspace, 4) Configure notification preferences. You'll receive real-time alerts and can perform actions directly from Slack. We also integrate with 50+ other tools. Need the setup guide?",
+    "category": "technical"
+  },
+  {
+    "id": 27,
+    "question": "I'm having trouble with the checkout process.",
+    "response": "I apologize for the inconvenience. Common checkout issues: 1) Browser cache—try clearing it or using incognito mode, 2) Ad blockers—temporarily disable them, 3) Payment declined—verify card details with your bank. Which error are you seeing? If you share your cart details, I can also process the order manually over chat with a 10% discount for the trouble.",
+    "category": "technical"
+  },
+  {
+    "id": 28,
+    "question": "Do you offer training for new users?",
+    "response": "Absolutely! We provide: 1) Free on-demand video tutorials (30+ lessons) at learn.company.com, 2) Live weekly webinars every Thursday at 2 PM EST, 3) Comprehensive documentation and guides, 4) For Enterprise customers: personalized onboarding sessions with a specialist. Which learning format works best for you? I can send you personalized recommendations.",
+    "category": "support"
+  },
+  {
+    "id": 29,
+    "question": "Why is the app so slow?",
+    "response": "I apologize for the performance issues. Let's troubleshoot: 1) Check your internet connection speed, 2) Clear the app cache (Settings > Storage > Clear Cache), 3) Update to the latest version (v3.2.1 released yesterday with performance improvements), 4) Restart your device. If issues persist, please share your device model and OS version so I can investigate further. We're committed to resolving this.",
+    "category": "technical"
+  },
+  {
+    "id": 30,
+    "question": "Can I transfer my subscription to another person?",
+    "response": "Yes, subscriptions are transferable! To transfer: 1) The new account holder must create an account, 2) Contact us with both email addresses, 3) We'll verify ownership and process the transfer within 24 hours. The new owner will retain all remaining subscription time. There's no transfer fee. Would you like to start the process now?",
+    "category": "account"
+  },
+  {
+    "id": 31,
+    "question": "What happens if I exceed my plan limits?",
+    "response": "Great question! If you approach your plan limits (storage, users, API calls), we'll send email notifications at 80% and 95%. If you exceed limits: 1) Storage: Upload functionality pauses until you upgrade or delete files, 2) Users: New user invites are blocked, 3) API calls: Rate limiting applies. You can upgrade anytime to increase limits immediately. We also offer temporary overages for $0.10 per GB or user.",
+    "category": "account"
+  },
+  {
+    "id": 32,
+    "question": "I didn't receive my order confirmation email.",
+    "response": "Let me check... I can see your order #ORD-45678 was successfully placed 10 minutes ago. The confirmation email might be in your spam folder—can you check there? If not, I'll resend it immediately to your registered email (john@email.com). You can also view order details anytime in your account dashboard under 'Order History.' Should I resend the confirmation?",
+    "category": "order"
+  },
+  {
+    "id": 33,
+    "question": "Are there any setup fees?",
+    "response": "No setup fees! All our plans include free setup and onboarding. You only pay the monthly/annual subscription fee. Enterprise customers also receive complimentary custom integration setup (normally $2,000 value) and dedicated migration assistance from your previous solution. We believe in transparent pricing with no hidden costs.",
+    "category": "sales"
+  },
+  {
+    "id": 34,
+    "question": "Can I customize the dashboard?",
+    "response": "Yes! Our dashboard is fully customizable: 1) Drag-and-drop widgets to rearrange, 2) Show/hide specific metrics, 3) Create multiple custom views for different workflows, 4) Save and share dashboard templates with your team, 5) Choose from 10 pre-built templates. Go to Dashboard > Customize (top right corner). Want me to suggest a layout based on your role?",
+    "category": "product_info"
+  },
+  {
+    "id": 35,
+    "question": "How do I delete my account?",
+    "response": "I'm sorry to see you go! To delete your account: Settings > Account > Delete Account. You'll be asked to confirm and optionally provide feedback. Important: Account deletion is permanent and irreversible—all data will be erased within 30 days per GDPR. Consider exporting your data first (Settings > Export Data). Is there anything we could do to improve your experience instead?",
+    "category": "account"
+  },
+  {
+    "id": 36,
+    "question": "What's included in the warranty?",
+    "response": "All our products include a 2-year manufacturer's warranty covering defects in materials and workmanship. Extended warranty (up to 5 years) is available for 15% of product price. The warranty includes free repairs/replacements and covers shipping both ways. Accidental damage is not covered but can be added with our Protection Plan ($29/year). Claims are processed within 3-5 business days.",
+    "category": "policy"
+  },
+  {
+    "id": 37,
+    "question": "Do you support multi-factor authentication?",
+    "response": "Yes! We strongly recommend enabling 2FA for security. Supported methods: 1) SMS codes, 2) Authenticator apps (Google Authenticator, Authy), 3) Hardware keys (YubiKey, Titan), 4) Biometric (fingerprint, Face ID on mobile). Enable it under Settings > Security > Two-Factor Authentication. It takes 2 minutes to set up. Would you like step-by-step instructions?",
+    "category": "security"
+  },
+  {
+    "id": 38,
+    "question": "I was charged but didn't place an order.",
+    "response": "This is concerning—let's resolve it immediately. I see a charge of $89.99 on [date]. This could be: 1) Fraudulent activity—I'll escalate to our fraud team, 2) Forgotten subscription renewal, 3) Family member purchase. I'm immediately refunding this charge (2-3 business days) and securing your account. Please change your password now and review recent account activity. Should I also cancel any active subscriptions?",
+    "category": "billing"
+  },
+  {
+    "id": 39,
+    "question": "Can I schedule a demo?",
+    "response": "Absolutely! I'd be happy to schedule a personalized demo. Our product specialists are available Monday-Friday 9 AM - 6 PM EST. Demos are 30-45 minutes and tailored to your specific use case. Please visit calendly.com/company-demos or I can book it for you right now. What's your preferred date and time? We can also do evenings or weekends for Enterprise prospects.",
+    "category": "sales"
+  },
+  {
+    "id": 40,
+    "question": "How do I report a bug?",
+    "response": "Thank you for helping us improve! Report bugs via: 1) In-app: Click Help > Report Bug, 2) Email: bugs@company.com, 3) Our GitHub issues page for developers. Please include: steps to reproduce, expected vs. actual behavior, screenshots, device/browser info. Critical bugs are addressed within 24 hours. We'll send you updates as we investigate. What issue are you experiencing?",
+    "category": "support"
+  },
+  {
+    "id": 41,
+    "question": "What's your SLA?",
+    "response": "Our Service Level Agreements vary by plan: Pro plan (99.5% uptime, 12-hour response), Enterprise (99.9% uptime, 1-hour response for critical issues). We monitor systems 24/7 and post real-time status at status.company.com. If we miss our SLA, you receive automatic service credits (10% of monthly fee per incident). Our average uptime last year was 99.97%. Would you like to see our detailed SLA document?",
+    "category": "policy"
+  },
+  {
+    "id": 42,
+    "question": "Can I use this for commercial purposes?",
+    "response": "Yes! All our paid plans include full commercial use rights. You can use our service for client work, reselling, or any business purpose. Attribution is appreciated but not required. Our free plan is limited to personal/non-commercial use. For white-labeling or OEM partnerships, please contact enterprise@company.com. Would you like information about our commercial licensing options?",
+    "category": "policy"
+  },
+  {
+    "id": 43,
+    "question": "I need an invoice for my purchase.",
+    "response": "I'll generate that immediately! Invoices are automatically sent to your email after each purchase, but I can resend it. Go to Account > Billing > Invoices to view/download all invoices. You can also customize invoice details (company name, VAT number, billing address) in Settings > Billing > Invoice Preferences. Would you like me to email the invoice to a different address?",
+    "category": "billing"
+  },
+  {
+    "id": 44,
+    "question": "How do I add team members?",
+    "response": "Easy! Go to Settings > Team > Invite Members. Enter their email addresses (comma-separated for multiple), assign roles (Admin, Editor, Viewer), and click 'Send Invites.' They'll receive email invitations with setup instructions. You can add up to your plan limit (Pro: 10, Enterprise: unlimited). Each member gets their own login. Need help setting up permission levels?",
+    "category": "account"
+  },
+  {
+    "id": 45,
+    "question": "Is your service HIPAA compliant?",
+    "response": "Yes! Our Enterprise plan is HIPAA compliant. We offer: BAA (Business Associate Agreement) signing, encrypted data at rest and in transit (AES-256), audit logs, access controls, and regular compliance audits. We're also SOC 2 Type II certified. HIPAA compliance requires Enterprise plan ($299/month minimum). Would you like to speak with our compliance team to discuss your specific healthcare requirements?",
+    "category": "compliance"
+  },
+  {
+    "id": 46,
+    "question": "Can I pause my subscription?",
+    "response": "Yes! We offer a subscription pause feature for up to 3 months. During the pause: 1) No charges, 2) Data is preserved, 3) Read-only access maintained. To pause: Settings > Subscription > Pause. You can resume anytime. This is perfect for seasonal businesses or extended breaks. Alternatively, we can downgrade you to our free plan temporarily. Which option works better for you?",
+    "category": "account"
+  },
+  {
+    "id": 47,
+    "question": "What browsers do you support?",
+    "response": "We support all modern browsers: Chrome 90+, Firefox 88+, Safari 14+, Edge 90+. For optimal performance, we recommend the latest versions. Internet Explorer is not supported. Our app is also available as a Progressive Web App (PWA) for offline access. Mobile browsers are fully supported on iOS 13+ and Android 8+. Having compatibility issues? Share your browser and version, and I'll help troubleshoot.",
+    "category": "technical"
+  },
+  {
+    "id": 48,
+    "question": "How secure is my payment information?",
+    "response": "Extremely secure! We use Stripe, an industry-leading payment processor. Your card details are never stored on our servers—they're tokenized and encrypted by Stripe's PCI-DSS Level 1 certified infrastructure (the highest security standard). All transactions use 256-bit SSL encryption. We never see your full card number. Additionally, we support 3D Secure authentication for extra protection.",
+    "category": "security"
+  },
+  {
+    "id": 49,
+    "question": "Can I get a custom contract?",
+    "response": "Absolutely! For Enterprise customers, we provide custom contracts tailored to your requirements: custom payment terms, specific SLAs, data residency requirements, liability provisions, and more. Our legal team works with yours to ensure compliance with your procurement policies. Minimum commitment for custom contracts is typically $25K annually. Shall I connect you with our Enterprise sales team?",
+    "category": "sales"
+  },
+  {
+    "id": 50,
+    "question": "What's new in the latest update?",
+    "response": "Great timing! Version 3.2 just launched with exciting features: 1) AI-powered search (30% faster), 2) Dark mode improvements, 3) Bulk operations (50x speed increase), 4) Mobile app redesign, 5) 15 bug fixes. Full changelog at blog.company.com/v3-2-release. Auto-updates are enabled by default. Experiencing any issues with the new version? We're here to help!",
+    "category": "product_info"
+  },
+  {
+    "id": 51,
+    "question": "Do you offer non-profit discounts?",
+    "response": "Yes! Registered non-profits get 50% off all paid plans. To apply: 1) Email nonprofit@company.com with your 501(c)(3) documentation, 2) We verify (1-2 business days), 3) Discount is automatically applied to your account. Educational institutions also qualify. The discount renews annually with re-verification. This is our way of supporting organizations making a difference!",
+    "category": "sales"
+  },
+  {
+    "id": 52,
+    "question": "I'm getting an error message.",
+    "response": "I'll help you resolve this. Could you please share: 1) The exact error message text, 2) What you were doing when it appeared, 3) Your device/browser. Common fixes while we troubleshoot: clear browser cache, try incognito mode, disable browser extensions, check your internet connection. If urgent, I can escalate to our technical team for immediate assistance. What's the error message?",
+    "category": "technical"
+  },
+  {
+    "id": 53,
+    "question": "Can I import data from my previous provider?",
+    "response": "Yes! We support data migration from 20+ popular platforms. Upload your export file (CSV, JSON, XML) at Settings > Import Data. We'll automatically map fields and notify you when complete (usually 10-30 minutes). For large migrations (10K+ records) or complex data, our team provides free migration assistance. Enterprise customers get dedicated white-glove migration service. Which platform are you migrating from?",
+    "category": "technical"
+  },
+  {
+    "id": 54,
+    "question": "What's your refund policy?",
+    "response": "We offer a 30-day money-back guarantee, no questions asked! If you're unsatisfied for any reason, contact us within 30 days of purchase for a full refund. Refunds are processed to the original payment method within 5-7 business days. Annual subscriptions are prorated if canceled after 30 days. We want you to be completely satisfied with our service.",
+    "category": "policy"
+  },
+  {
+    "id": 55,
+    "question": "How do I contact support?",
+    "response": "We're available 24/7 through multiple channels: 1) Live Chat (this conversation—fastest!), 2) Email: support@company.com (respond within 2 hours), 3) Phone: 1-800-COMPANY (M-F 8 AM-8 PM EST), 4) Knowledge Base: help.company.com (instant answers), 5) Community Forum. Enterprise customers have a dedicated Slack channel. How can I help you right now?",
+    "category": "support"
+  },
+  {
+    "id": 56,
+    "question": "Are there API rate limits?",
+    "response": "Yes, rate limits vary by plan: Free (100 requests/hour), Pro (1,000 requests/hour), Enterprise (10,000+ requests/hour, negotiable). Rate limit info is included in response headers. If you exceed limits, requests return a 429 status code. You can monitor usage in your dashboard under API > Usage. Need higher limits? We can customize Enterprise plans. What's your expected API volume?",
+    "category": "technical"
+  },
+  {
+    "id": 57,
+    "question": "Can I white-label your product?",
+    "response": "Yes! Our Enterprise Plus plan ($999/month) includes white-labeling: custom domain, branded interface, logo replacement, email customization, and remove our branding. You can resell under your own brand. We also offer OEM partnerships for deeper customization. Setup takes 5-10 business days. Interested in becoming a reseller partner? I'll connect you with our partnerships team.",
+    "category": "sales"
+  },
+  {
+    "id": 58,
+    "question": "What file formats do you support?",
+    "response": "We support a wide range of formats: Documents (PDF, DOCX, TXT, MD), Spreadsheets (XLSX, CSV, XLS), Images (JPG, PNG, GIF, SVG, WebP), Videos (MP4, MOV, AVI), Archives (ZIP, RAR, 7Z). Max file size: 100MB (Pro), 1GB (Enterprise). Files are automatically converted to optimal formats. Need support for a specific format not listed? Let me know!",
+    "category": "technical"
+  },
+  {
+    "id": 59,
+    "question": "Do you have an affiliate program?",
+    "response": "Yes! Our affiliate program offers 20% recurring commission for all referrals. Benefits: 90-day cookie duration, dedicated affiliate dashboard, marketing materials, monthly payouts (PayPal/bank), and dedicated affiliate support. Apply at company.com/affiliates. Approval takes 1-2 business days. Top affiliates earn $5K+ monthly. Interested in joining? I can fast-track your application!",
+    "category": "partnership"
+  },
+  {
+    "id": 60,
+    "question": "Can I get a product roadmap?",
+    "response": "Our public roadmap is at roadmap.company.com. Upcoming features (next 3 months): Advanced analytics dashboard, Zapier integration, mobile app widgets, collaboration improvements, and 20+ feature requests. We update it monthly. You can vote on features and submit ideas. Enterprise customers get quarterly roadmap reviews with our product team. Any specific features you're hoping to see?",
+    "category": "product_info"
+  },
+  {
+    "id": 61,
+    "question": "Why did my card get declined?",
+    "response": "Card declines usually occur due to: 1) Insufficient funds, 2) Incorrect card details (CVV, expiration), 3) Bank fraud prevention, 4) International transaction blocks. Try: verify card details, contact your bank to authorize the charge, or use a different card. I can also send a payment link for PayPal/Apple Pay. The charge is $X.XX. Would you like to try again or use an alternative method?",
+    "category": "billing"
+  },
+  {
+    "id": 62,
+    "question": "How do I enable notifications?",
+    "response": "To customize notifications: Settings > Notifications > choose preferences for Email, Push (mobile), SMS, and In-App alerts. You can set preferences per event type (new messages, updates, promotions). Enable browser notifications when prompted or go to your browser settings if you previously blocked them. I recommend enabling critical alerts at minimum. Want me to guide you through optimal settings?",
+    "category": "technical"
+  },
+  {
+    "id": 63,
+    "question": "What's the difference between your plan tiers?",
+    "response": "Here's a quick comparison:\n\nFree: 1 user, 5GB storage, basic features, community support\nPro ($49/mo): 10 users, 100GB storage, advanced features, priority support, integrations\nEnterprise ($199/mo): Unlimited users, 1TB storage, all features, 24/7 support, SLA, custom integrations, dedicated manager\n\nMost small teams start with Pro. Need help choosing? Tell me your team size and key requirements.",
+    "category": "sales"
+  },
+  {
+    "id": 64,
+    "question": "Can I get historical data restored?",
+    "response": "Yes! We maintain backups for: Pro (30 days), Enterprise (90 days). To restore data: submit a request at Settings > Data Recovery with the date range needed. Restoration takes 2-4 hours and costs $50 (waived for Enterprise). Critical data loss? I can escalate for immediate recovery (1-hour turnaround). What data do you need restored and from when?",
+    "category": "technical"
+  },
+  {
+    "id": 65,
+    "question": "Is there a mobile app for tablets?",
+    "response": "Yes! Our app is optimized for tablets (iPad and Android tablets). It includes tablet-specific features: split-screen mode, stylus support, landscape optimized layouts, and keyboard shortcuts. Download from the App Store or Google Play (same app, adaptive UI). Tablets running iOS 13+ or Android 8+ are supported. The tablet experience is highly rated—4.9 stars! Need help getting started?",
+    "category": "product_info"
+  },
+  {
+    "id": 66,
+    "question": "How do I provide feedback?",
+    "response": "We love feedback! Share via: 1) In-app feedback widget (bottom-right corner), 2) Email: feedback@company.com, 3) Feature requests: roadmap.company.com/request, 4) Monthly user surveys, 5) Beta testing program. Every submission is reviewed by our product team. We implement community-requested features quarterly. As thanks, feature suggeste rs get free premium credits! What feedback do you have for us?",
+    "category": "support"
+  },
+  {
+    "id": 67,
+    "question": "Can you walk me through the setup process?",
+    "response": "Absolutely! Here's your personalized setup guide:\n\n1. Create account (done!)\n2. Complete profile (Settings > Profile)\n3. Invite team members (Settings > Team)\n4. Import existing data (Settings > Import)\n5. Customize your workspace (Dashboard > Customize)\n6. Set up integrations (Settings > Integrations)\n\nEach step takes 2-3 minutes. I can guide you through each one, or you can follow our interactive tutorial (will appear on your dashboard). Which would you prefer?",
+    "category": "support"
+  },
+  {
+    "id": 68,
+    "question": "What happens to my data if I cancel?",
+    "response": "When you cancel: 1) You retain full access until the end of your billing period, 2) After that, your account becomes read-only for 90 days (you can export data), 3) After 90 days, data is permanently deleted per our retention policy. We strongly recommend exporting your data before canceling (Settings > Export Data). You can reactivate anytime within 90 days to restore full access.",
+    "category": "policy"
+  },
+  {
+    "id": 69,
+    "question": "Do you support single sign-on?",
+    "response": "Yes! SSO is available on Enterprise plans. We support: SAML 2.0, OAuth 2.0, OpenID Connect. Compatible with Okta, Azure AD, Google Workspace, OneLogin, and custom identity providers. Setup takes 1-2 hours with our documentation (docs.company.com/sso) or we provide implementation support. SSO enforces your organization's authentication policies. Ready to set it up? I'll connect you with our technical team.",
+    "category": "enterprise"
+  },
+  {
+    "id": 70,
+    "question": "Can I automate recurring tasks?",
+    "response": "Absolutely! Automation options: 1) Built-in automation rules (Settings > Automation) - if/then logic for common tasks, 2) Scheduled tasks (daily/weekly/monthly), 3) API webhooks for custom automation, 4) Zapier integration (5,000+ app connections), 5) Our marketplace has pre-built automation templates. Pro+ users get unlimited automations. What task would you like to automate? I can suggest a solution.",
+    "category": "product_info"
+  },
+  {
+    "id": 71,
+    "question": "I need a receipt for my expense report.",
+    "response": "I'll generate that right away! Receipts are automatically emailed after each transaction. You can also download them anytime from Account > Billing > Receipts. Receipts include all required details: itemized charges, payment method, date, invoice number, and your company information. Need it emailed to your accounting department? Provide their email and I'll send it immediately.",
+    "category": "billing"
+  },
+  {
+    "id": 72,
+    "question": "How do I upgrade my plan?",
+    "response": "Upgrading is instant! Go to Settings > Subscription > Upgrade. Choose your new plan, and it activates immediately. You'll only pay the prorated difference for the current billing period. All your data and settings remain unchanged. Upgrade anytime, downgrade at the end of your billing period. Need a custom quote for multiple users? I can create one now. Which plan interests you?",
+    "category": "account"
+  },
+  {
+    "id": 73,
+    "question": "Can I try Enterprise features before committing?",
+    "response": "Yes! We offer a 14-day Enterprise trial for qualified teams (5+ users). This includes all Enterprise features: unlimited users, 1TB storage, priority support, SSO, and dedicated onboarding. No credit card required for the trial. After 14 days, choose to subscribe or revert to Pro. I can activate your trial immediately—just confirm your team size and use case. Interested?",
+    "category": "sales"
+  },
+  {
+    "id": 74,
+    "question": "What's your uptime guarantee?",
+    "response": "We guarantee 99.9% uptime for Enterprise customers (99.5% for Pro). Last 12 months: 99.97% actual uptime. We have: redundant infrastructure across 3 regions, automated failover, 24/7 monitoring, and incident response within 15 minutes. Check real-time status at status.company.com. If we breach our SLA, you automatically receive 10% service credit. We take reliability seriously—it's our top priority.",
+    "category": "policy"
+  },
+  {
+    "id": 75,
+    "question": "How do I collaborate with external partners?",
+    "response": "Easy! You have two options: 1) Guest access (free) - invite external users with limited permissions via Settings > Team > Invite Guest. They can view/comment but not edit. 2) Client portal - branded space for external collaboration (Enterprise only). Guests don't count toward your user limit. Set granular permissions per guest. Want to invite someone now? Provide their email and permission level.",
+    "category": "collaboration"
+  },
+  {
+    "id": 76,
+    "question": "What certifications do you have?",
+    "response": "We maintain multiple security and compliance certifications: SOC 2 Type II (audited annually), ISO 27001, GDPR compliant, CCPA compliant, HIPAA available (Enterprise), PCI DSS Level 1 (payment processing). We also undergo annual penetration testing and maintain cyber insurance. All certificates are available at company.com/security/certifications. Need specific documentation for your compliance team?",
+    "category": "compliance"
+  },
+  {
+    "id": 77,
+    "question": "Can I customize user permissions?",
+    "response": "Yes! We have role-based access control (RBAC) with 3 default roles: Admin (full access), Editor (create/edit), Viewer (read-only). Enterprise customers can create custom roles with granular permissions (30+ permissions to mix and match). Assign roles per user in Settings > Team > Manage Roles. You can also set department-level permissions. Need help designing your permission structure?",
+    "category": "account"
+  },
+  {
+    "id": 78,
+    "question": "Is there a way to test API without coding?",
+    "response": "Absolutely! We provide: 1) Interactive API documentation with 'Try It' buttons at docs.company.com/api, 2) Postman collection (pre-configured requests), 3) API playground in your dashboard (Settings > API > Playground), 4) cURL examples for every endpoint. No coding needed to test! You'll need an API key (generate at Settings > API Keys). Want me to walk you through making your first API call?",
+    "category": "technical"
+  },
+  {
+    "id": 79,
+    "question": "What languages do you support?",
+    "response": "Our platform is available in 15 languages: English, Spanish, French, German, Italian, Portuguese, Dutch, Russian, Japanese, Korean, Chinese (Simplified & Traditional), Arabic, Hindi, and Turkish. Change language in Settings > Preferences > Language. Customer support is available in English, Spanish, and French 24/7. Other languages have email support with 4-hour response times. Need help in a specific language?",
+    "category": "general"
+  },
+  {
+    "id": 80,
+    "question": "How do I handle GDPR requests?",
+    "response": "We make GDPR compliance easy: 1) Data export: Settings > Privacy > Export My Data (receives in 24hrs), 2) Data deletion: Settings > Account > Delete Account (permanent in 30 days), 3) Data rectification: Update any info in account settings, 4) For requests on behalf of your customers: use our GDPR API endpoints or contact dpo@company.com. We respond to all GDPR requests within 30 days as required by law.",
+    "category": "compliance"
+  },
+  {
+    "id": 81,
+    "question": "Can I embed your product in my website?",
+    "response": "Yes! We offer embeddable widgets and iframes. Implementation: 1) Generate embed code at Settings > Embed, 2) Customize appearance (colors, size, features), 3) Copy code snippet, 4) Paste into your website HTML. Widgets are responsive and match your site's styling. Enterprise customers can white-label embeds. We also have WordPress, Wix, and Squarespace plugins. Need help with implementation?",
+    "category": "technical"
+  },
+  {
+    "id": 82,
+    "question": "What's your data retention policy?",
+    "response": "Our retention policy: Active accounts - indefinite storage, Canceled accounts - 90-day grace period (read-only), Deleted accounts - 30-day soft delete, then permanent deletion. Backups are retained for 90 days (Enterprise) or 30 days (Pro). We never sell or share your data. You can export data anytime. For legal compliance, we can extend retention or expedite deletion upon request. Questions about your specific data?",
+    "category": "policy"
+  },
+  {
+    "id": 83,
+    "question": "Do you offer phone support?",
+    "response": "Phone support availability depends on your plan: Free - no phone support, Pro - callback support (request via chat, 2-hour response), Enterprise - direct phone line 24/7 with 5-minute answer time. All customers have 24/7 chat and email support. Our average chat response is under 2 minutes. Since you're chatting with me now, how can I help you immediately? Need to discuss something complex? I can arrange a callback.",
+    "category": "support"
+  },
+  {
+    "id": 84,
+    "question": "Can I see a demo of advanced features?",
+    "response": "I'd love to show you! We have: 1) Interactive product tours (will launch in your dashboard), 2) Pre-recorded feature demos at videos.company.com, 3) Live personalized demos (book at calendly.com/company-demos), 4) Sandbox environment with sample data to explore (activate at Settings > Sandbox Mode). Which advanced features interest you most? I can point you to specific resources or schedule a live demo with our product specialist.",
+    "category": "sales"
+  },
+  {
+    "id": 85,
+    "question": "How do I optimize performance?",
+    "response": "Great question! Performance optimization tips: 1) Enable caching (Settings > Performance > Enable Cache), 2) Limit data displayed per page (Settings > Display > Pagination), 3) Use filters instead of loading all records, 4) Archive old data (Settings > Data Management), 5) Optimize uploaded images (auto-compression available). For technical optimizations: use our CDN endpoints, enable HTTP/2, leverage API pagination. Experiencing slowness? Share details and I'll investigate.",
+    "category": "technical"
+  },
+  {
+    "id": 86,
+    "question": "What's your approach to AI and data privacy?",
+    "response": "We take AI ethics seriously: 1) Your data is NEVER used to train AI models without explicit opt-in, 2) AI features can be disabled (Settings > AI > Opt Out), 3) All AI processing happens on secure servers, 4) We're transparent about AI use in our privacy policy, 5) Enterprise customers can require on-premise AI processing. Our AI features enhance productivity while protecting privacy. Want details on specific AI features?",
+    "category": "privacy"
+  },
+  {
+    "id": 87,
+    "question": "Can I purchase additional storage?",
+    "response": "Yes! Storage add-ons: $10/month per 50GB (Pro plan) or $50/month per 500GB (Enterprise). Purchase at Settings > Subscription > Add Storage. Changes take effect immediately. Alternatively, consider upgrading plans—higher tiers include more storage. Need help estimating your storage needs? I can analyze your current usage and recommend the most cost-effective option.",
+    "category": "sales"
+  },
+  {
+    "id": 88,
+    "question": "How do I troubleshoot login issues?",
+    "response": "Let's fix your login issue. Common solutions: 1) Reset password (click 'Forgot Password'), 2) Clear browser cache and cookies, 3) Try incognito/private mode, 4) Disable browser extensions, 5) Check if Caps Lock is on, 6) Verify correct email address. Still can't log in? Your account might be locked—I can unlock it after identity verification (confirm email and phone). Or there may be a 2FA issue—do you have access to your authenticator?",
+    "category": "technical"
+  },
+  {
+    "id": 89,
+    "question": "What's your disaster recovery plan?",
+    "response": "We have comprehensive disaster recovery: 1) Real-time data replication across 3 geographic regions, 2) Automated backups every 4 hours, 3) Recovery Time Objective (RTO): 4 hours, Recovery Point Objective (RPO): 4 hours, 4) Tested quarterly with simulated disasters, 5) Incident response team on-call 24/7. In case of major outages, we communicate via status.company.com and email. Enterprise customers get detailed DR documentation and annual DR testing reports.",
+    "category": "enterprise"
+  },
+  {
+    "id": 90,
+    "question": "Can I get usage reports?",
+    "response": "Absolutely! Access reports at Dashboard > Reports. Available reports: 1) User activity (logins, actions), 2) Storage usage trends, 3) API consumption, 4) Team performance metrics, 5) Cost breakdown. Export as PDF, CSV, or Excel. Schedule automated reports (daily/weekly/monthly) via email. Enterprise customers get custom report builder with 50+ metrics. What specific metrics would you like to track? I can help set up your first report.",
+    "category": "analytics"
+  },
+  {
+    "id": 91,
+    "question": "Do you have a bug bounty program?",
+    "response": "Yes! Our bug bounty program rewards security researchers: $100-$5,000 depending on severity (critical vulnerabilities pay up to $10,000). Report vulnerabilities at security@company.com or via HackerOne. We respond within 24 hours and fix critical bugs within 72 hours. Responsible disclosure guidelines at company.com/security/disclosure. Found a vulnerability? Report it confidentially and we'll credit you in our security hall of fame (with permission).",
+    "category": "security"
+  },
+  {
+    "id": 92,
+    "question": "How do I handle large file uploads?",
+    "response": "For large files (100MB+), we recommend: 1) Use our desktop app (supports background uploads and auto-resume), 2) Enable chunked uploads in web (Settings > Uploads > Chunked Mode), 3) Use FTP/SFTP access (Enterprise only), 4) API multipart uploads for developers. Max file size: 100MB (Pro), 1GB (Enterprise). Files upload in the background—you can close the browser. Experiencing upload failures? Check your internet stability and try again.",
+    "category": "technical"
+  },
+  {
+    "id": 93,
+    "question": "Can I have multiple organizations under one account?",
+    "response": "Yes! Our workspace feature allows this. Create multiple workspaces at Settings > Workspaces > New Workspace. Each workspace has separate: users, data, billing, settings. You can switch between workspaces easily (workspace selector in top menu). Pay separately for each or use our multi-workspace discount (15% off for 3+ workspaces). Enterprise customers can create unlimited workspaces. How many workspaces do you need?",
+    "category": "account"
+  },
+  {
+    "id": 94,
+    "question": "What integrations are available?",
+    "response": "We integrate with 100+ tools including: Productivity (Slack, Teams, Google Workspace), CRM (Salesforce, HubSpot), Project Management (Asana, Jira, Trello), Storage (Dropbox, Google Drive, OneDrive), Payment (Stripe, PayPal), Marketing (Mailchimp, Marketo), Analytics (Google Analytics, Mixpanel), and more. Plus Zapier/Make.com for 5,000+ apps. See all integrations at company.com/integrations. Which tools do you use? I'll confirm compatibility.",
+    "category": "integrations"
+  },
+  {
+    "id": 95,
+    "question": "How do I benchmark my usage against industry?",
+    "response": "Great strategic question! We provide industry benchmarking (Enterprise feature): Dashboard > Benchmarks shows how your metrics compare to anonymized industry averages by company size and sector. Metrics include: adoption rates, feature utilization, efficiency scores. We analyze data from 10,000+ customers. You'll see percentile rankings and improvement recommendations. This helps you optimize ROI. Want to see your benchmark report? I can generate a preview.",
+    "category": "analytics"
+  },
+  {
+    "id": 96,
+    "question": "Can I run reports on historical data?",
+    "response": "Yes! Historical reporting available for: Pro (90 days), Enterprise (unlimited). Access at Reports > Historical > Select Date Range. Generate trend analyses, year-over-year comparisons, and custom time periods. Export data to Excel for deeper analysis or connect to BI tools (Tableau, Power BI) via our API. For older data, we can restore from archives ($50 fee, waived for Enterprise). What time period do you need to analyze?",
+    "category": "analytics"
+  },
+  {
+    "id": 97,
+    "question": "What happens during maintenance windows?",
+    "response": "Scheduled maintenance occurs monthly: 1st Sunday, 2 AM - 4 AM EST (2-hour window). During maintenance: service is read-only, no data loss, advance notice via email (7 days prior), status updates at status.company.com. Emergency maintenance is rare and announced immediately. We target zero downtime with rolling updates. Last year: 4 maintenance windows, 0 unplanned outages. Enterprise customers can request custom maintenance schedules.",
+    "category": "operations"
+  },
+  {
+    "id": 98,
+    "question": "How do I learn advanced workflows?",
+    "response": "We offer comprehensive learning resources: 1) Academy courses at learn.company.com (free certification program), 2) Weekly live webinars (advanced topics), 3) Office hours every Friday (Q&A with product experts), 4) YouTube channel with 200+ tutorials, 5) Community forum for peer learning. Enterprise customers get quarterly training sessions with a dedicated specialist. What workflows are you trying to master? I can recommend specific resources.",
+    "category": "education"
+  },
+  {
+    "id": 99,
+    "question": "Can I get priority feature development?",
+    "response": "Yes! Our Enterprise Plus and Strategic Partnership tiers include priority feature development: 1) Quarterly roadmap input meetings, 2) Dedicated engineering resources for custom features, 3) Beta access to new features, 4) Direct line to product team. Minimum commitment: $50K annually. We've built 100+ custom features for enterprise customers. Have specific requirements? Let's discuss a strategic partnership—I'll connect you with our VP of Product.",
+    "category": "enterprise"
+  },
+  {
+    "id": 100,
+    "question": "Is there a community forum?",
+    "response": "Yes! Our vibrant community at community.company.com has 50,000+ members: 1) Ask questions and get peer support, 2) Share best practices and templates, 3) Vote on feature requests, 4) Attend virtual meetups, 5) Connect with other users. Most questions answered within 1 hour. Our team moderates and contributes daily. Top contributors earn rewards (free premium months, swag, conference tickets). I can also help here—what would you like to know?",
+    "category": "community"
+  }
+]
