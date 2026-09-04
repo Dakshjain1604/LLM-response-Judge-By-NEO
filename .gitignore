@@ -8,6 +8,7 @@ __pycache__/
 .coverage
 dist/
 build/
+backend/data/
 .DS_Store
 .vscode/
 *.log
